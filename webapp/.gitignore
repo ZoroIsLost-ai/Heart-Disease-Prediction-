@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Synced automatically from ../heart.csv by scripts/copy-data.mjs
+public/data/heart.csv
+
+# Logs & local env
+*.log
+.env.local
+.env.*.local
